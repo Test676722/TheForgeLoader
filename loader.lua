@@ -187,7 +187,7 @@ _G.__DJ_Notify = function(evt) for _, fn in ipairs(subscribers) do pcall(fn, evt
 -- ================================================================
 -- LOAD ENCODED MODULES FROM PUBLIC REPO
 -- ================================================================
-local REPO_BASE = "https://raw.githubusercontent.com/Editza1/456hy65unrr6tubnfunt6hjgn/main/encoded/"
+local REPO_BASE = "https://raw.githubusercontent.com/Test676722/TheForgeLoader/main/encoded/"
 
 local function httpGet(url)
     local ok, res = pcall(function() return game:HttpGet(url, true) end)
